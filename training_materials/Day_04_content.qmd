@@ -12,7 +12,7 @@ lang: en
 format: 
     revealjs:
         logo: figs/TSE_logo.svg
-        footer: Thailand Skill Bridge (B0C690121) BOI STEM++ grant 2026
+        footer: Thailand Skill Bridge (BOC690121) BOI STEM++ grant 2026
         slide-number: true
         show-slide-number: all 
         theme: default
